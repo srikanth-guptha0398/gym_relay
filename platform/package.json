@@ -1,0 +1,37 @@
+{
+  "name": "gymrelay-platform",
+  "private": true,
+  "version": "0.1.0",
+  "description": "GymRelay dashboard, API and contracts. Workspace root.",
+  "packageManager": "pnpm@10.6.5",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "test": "pnpm -r test",
+    "db:start": "supabase start",
+    "db:stop": "supabase stop",
+    "db:reset": "supabase db reset",
+    "db:provision": "pnpm --filter @gymrelay/api db:provision",
+    "check": "pnpm typecheck && pnpm lint && pnpm test",
+    "env:local": "node scripts/write-local-env.mjs",
+    "gym:create": "pnpm --filter @gymrelay/api gym:create --",
+    "demo:seed": "pnpm --filter @gymrelay/api demo:seed --"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.14.0",
+    "supabase": "2.122.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.72.1"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "supabase",
+      "esbuild"
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+-- Local development seed. Synthetic, original data only: no real people, no personal-program content.
+-- Empty until the identity milestone adds the fictional gyms, staff and members the tenancy tests use.

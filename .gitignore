@@ -1,0 +1,56 @@
+# OS / editor
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.kotlin/
+
+# Raw media stays private: licence status of every file is tracked in commercial-content/manifests, never committed here
+workout_media/
+
+# Secrets and local config (only *.example files are committed)
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+GoogleService-Info.plist
+
+# Gradle / Android
+.gradle/
+build/
+captures/
+*.apk
+*.aab
+*.ap_
+
+# Node / dashboard / API
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+playwright-report/
+test-results/
+
+# Supabase local
+platform/supabase/.temp/
+platform/supabase/.branches/
+
+# Xcode
+iosApp/**/xcuserdata/
+iosApp/build/
+DerivedData/
+*.xcuserstate
+
+# Generated scratch
+*.log
+
+# Demo run state (process ids, logs, demo sign-in details)
+.demo/
+
+# Copied from node_modules on every dev/build run
+platform/apps/dashboard/public/zxing_reader.wasm

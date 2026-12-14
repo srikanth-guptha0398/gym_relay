@@ -1,0 +1,60 @@
+{
+  "$comment": "Licence and provenance record for placeholder media. Raw files stay private (workout_media/ is git-ignored). The publishing gate (docs/decisions.md ADR-004) allows an entry into a gym trial hand-off only when licenseStatus is 'verified', or 'owner-asserted-open-source' with licenseName, licenseUrl and any attribution recorded.",
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "internalExerciseId": "dev-barbell-bench-press",
+      "kind": "animation-gif",
+      "devOnly": false,
+      "publishable": false,
+      "licenseStatus": "owner-asserted-open-source",
+      "source": "Owner-supplied sample set (workout_media/sample-set). On 2026-11-16 the owner stated it came from open-source media and may be used in the app. The set contains no licence file.",
+      "providerPackage": null,
+      "purchaser": null,
+      "proofReference": null,
+      "commercialPlatformScope": null,
+      "tenantBrandingPermission": null,
+      "offlineCachePermission": null,
+      "permittedTransformations": null,
+      "attribution": null,
+      "redistributionLimits": null,
+      "expiry": null,
+      "reviewState": "not-reviewed",
+      "notes": "Used in the app and in builds the owner controls on the owner's say-so. Before a gym trial hand-off: record the licence name and URL, confirm it allows commercial use and what attribution it needs (show it in the app if required), and fill the remaining null fields. 'Open source' alone does not settle commercial use; some open licences (for example non-commercial ones) do not allow it. Only one exercise (barbell bench press) exists in the set; coverage list of 1394 names is kept privately in workout_media/sample-set/exerciseList.json.",
+      "files": [
+        {
+          "path": "workout_media/sample-set/180/0025.gif",
+          "widthPx": 180,
+          "bytes": 124389,
+          "sha256": "2de66afbc9229d7c23b888b39b3c6a917ce950b429082050be29bd8f96c85d75"
+        },
+        {
+          "path": "workout_media/sample-set/360/0025.gif",
+          "widthPx": 360,
+          "bytes": 338316,
+          "sha256": "f8abf94bee0c50393f914b039fe30050f367d47cc03befdf2d036347d1bea698"
+        },
+        {
+          "path": "workout_media/sample-set/720/0025.gif",
+          "widthPx": 720,
+          "bytes": 1142125,
+          "sha256": "4e523d14b2a6cd9be90c479d46d7a9870589d89a0010d8d0095f7f0168c73f37"
+        },
+        {
+          "path": "workout_media/sample-set/1080/0025.gif",
+          "widthPx": 1080,
+          "bytes": 1770792,
+          "sha256": "27d630966a96b4fc14d5d961f46dcfb7e69cffab180088b71ca5eba60ae4ff29"
+        }
+      ],
+      "usableInApp": true,
+      "licenseName": null,
+      "licenseUrl": null,
+      "attributionRequired": null,
+      "ownerStatement": {
+        "date": "2026-11-16",
+        "text": "Sample came from open-source media; we can use it for our app."
+      }
+    }
+  ]
+}
